@@ -1,0 +1,181 @@
+id_pedido,data,produto,categoria,quantidade,preco_unitario,regiao,canal_venda
+1001,2025-01-13,Mouse,Eletrônicos,6,80,Nordeste,Site
+1002,2025-03-13,Monitor,Eletrônicos,6,900,Sudeste,Loja Física
+1003,2025-02-14,SSD 1TB,Informática,5,450,Centro-Oeste,Site
+1004,2025-02-17,Notebook,Eletrônicos,2,3500,Sul,Loja Física
+1005,2025-01-14,Pen Drive,Informática,5,50,Sul,Loja Física
+1006,2025-08-03,SSD 1TB,Informática,2,450,Centro-Oeste,Loja Física
+1007,2025-01-04,Cadeira Gamer,Móveis,2,1200,Centro-Oeste,Marketplace
+1008,2025-03-21,Cadeira Gamer,Móveis,2,1200,Nordeste,Site
+1009,2025-07-14,Mouse,Eletrônicos,1,80,Nordeste,Marketplace
+1010,2025-05-16,Pen Drive,Informática,1,50,Centro-Oeste,Loja Física
+1011,2025-07-13,Mouse,Eletrônicos,1,80,Norte,Marketplace
+1012,2025-07-05,Pen Drive,Informática,5,50,Sul,Loja Física
+1013,2025-01-24,Mouse,Eletrônicos,6,80,Sul,Marketplace
+1014,2025-04-30,Mouse,Eletrônicos,1,80,Centro-Oeste,Marketplace
+1015,2025-11-22,Webcam,Acessórios,3,280,Sul,Marketplace
+1016,2025-04-18,Mesa de Escritório,Móveis,6,850,Nordeste,Loja Física
+1017,2025-11-08,Mouse,Eletrônicos,6,80,Sul,Loja Física
+1018,2025-03-25,Monitor,Eletrônicos,4,900,Centro-Oeste,Marketplace
+1019,2025-04-23,SSD 1TB,Informática,6,450,Nordeste,Site
+1020,2025-01-17,Monitor,Eletrônicos,3,900,Centro-Oeste,Marketplace
+1021,2025-04-19,Mouse,Eletrônicos,5,80,Nordeste,Site
+1022,2025-07-22,Webcam,Acessórios,6,280,Centro-Oeste,Site
+1023,2025-03-13,Cadeira Gamer,Móveis,2,1200,Norte,Loja Física
+1024,2025-10-27,Cadeira Gamer,Móveis,4,1200,Norte,Marketplace
+1025,2025-04-23,Mesa de Escritório,Móveis,2,850,Norte,Marketplace
+1026,2025-01-25,Mouse,Eletrônicos,1,80,Sul,Loja Física
+1027,2025-12-15,Teclado,Eletrônicos,4,150,Norte,Site
+1028,2025-07-15,Headset,Acessórios,5,220,Centro-Oeste,Loja Física
+1029,2025-10-11,Cadeira Gamer,Móveis,1,1200,Sudeste,Loja Física
+1030,2025-05-17,SSD 1TB,Informática,6,450,Nordeste,Site
+1031,2025-08-11,Cadeira Gamer,Móveis,2,1200,Centro-Oeste,Site
+1032,2025-09-14,Cadeira Gamer,Móveis,2,1200,Norte,Site
+1033,2025-11-24,Cadeira Gamer,Móveis,5,1200,Norte,Site
+1034,2025-07-11,Teclado,Eletrônicos,2,150,Norte,Loja Física
+1035,2025-11-03,Notebook,Eletrônicos,3,3500,Centro-Oeste,Site
+1036,2025-07-05,Mouse,Eletrônicos,3,80,Sul,Site
+1037,2025-10-18,Monitor,Eletrônicos,1,900,Sudeste,Loja Física
+1038,2025-02-05,Webcam,Acessórios,5,280,Sul,Site
+1039,2025-10-09,Webcam,Acessórios,2,280,Nordeste,Loja Física
+1040,2025-08-05,Pen Drive,Informática,2,50,Norte,Loja Física
+1041,2025-06-09,Monitor,Eletrônicos,4,900,Nordeste,Marketplace
+1042,2025-08-20,SSD 1TB,Informática,1,450,Sul,Site
+1043,2025-06-23,Mouse,Eletrônicos,1,80,Norte,Loja Física
+1044,2025-10-29,Monitor,Eletrônicos,2,900,Sudeste,Site
+1045,2025-04-28,Notebook,Eletrônicos,1,3500,Sudeste,Marketplace
+1046,2025-09-21,Mouse,Eletrônicos,2,80,Nordeste,Loja Física
+1047,2025-04-20,Webcam,Acessórios,5,280,Sul,Loja Física
+1048,2025-10-23,Pen Drive,Informática,4,50,Sul,Marketplace
+1049,2025-04-08,Headset,Acessórios,1,220,Sudeste,Loja Física
+1050,2025-07-01,Headset,Acessórios,4,220,Centro-Oeste,Marketplace
+1051,2025-12-11,Notebook,Eletrônicos,6,3500,Sudeste,Site
+1052,2025-06-23,Headset,Acessórios,1,220,Sul,Site
+1053,2025-10-02,Monitor,Eletrônicos,4,900,Sul,Marketplace
+1054,2025-05-23,Teclado,Eletrônicos,4,150,Sul,Site
+1055,2025-10-09,Webcam,Acessórios,1,280,Sudeste,Loja Física
+1056,2025-01-08,SSD 1TB,Informática,1,450,Sul,Site
+1057,2025-09-06,Headset,Acessórios,4,220,Sul,Marketplace
+1058,2025-03-26,Notebook,Eletrônicos,4,3500,Sudeste,Marketplace
+1059,2025-08-21,Cadeira Gamer,Móveis,3,1200,Centro-Oeste,Loja Física
+1060,2025-12-05,SSD 1TB,Informática,6,450,Centro-Oeste,Site
+1061,2025-06-01,Monitor,Eletrônicos,2,900,Sudeste,Loja Física
+1062,2025-02-01,SSD 1TB,Informática,6,450,Nordeste,Site
+1063,2025-10-27,Notebook,Eletrônicos,4,3500,Norte,Loja Física
+1064,2025-01-30,Teclado,Eletrônicos,5,150,Sudeste,Site
+1065,2025-11-01,Mouse,Eletrônicos,1,80,Sul,Marketplace
+1066,2025-10-19,Mouse,Eletrônicos,2,80,Norte,Loja Física
+1067,2025-11-14,Notebook,Eletrônicos,1,3500,Centro-Oeste,Loja Física
+1068,2025-10-17,Pen Drive,Informática,5,50,Nordeste,Marketplace
+1069,2025-12-09,Monitor,Eletrônicos,6,900,Nordeste,Site
+1070,2025-07-22,Cadeira Gamer,Móveis,2,1200,Nordeste,Marketplace
+1071,2025-02-07,Mesa de Escritório,Móveis,1,850,Centro-Oeste,Loja Física
+1072,2025-02-21,Pen Drive,Informática,1,50,Norte,Site
+1073,2025-05-16,SSD 1TB,Informática,2,450,Nordeste,Site
+1074,2025-07-09,Monitor,Eletrônicos,3,900,Sul,Marketplace
+1075,2025-12-27,SSD 1TB,Informática,3,450,Norte,Loja Física
+1076,2025-01-05,SSD 1TB,Informática,6,450,Norte,Marketplace
+1077,2025-03-10,Mouse,Eletrônicos,3,80,Sudeste,Site
+1078,2025-03-21,SSD 1TB,Informática,3,450,Nordeste,Loja Física
+1079,2025-06-25,Monitor,Eletrônicos,2,900,Nordeste,Loja Física
+1080,2025-05-09,Webcam,Acessórios,1,280,Sudeste,Loja Física
+1081,2025-05-22,Headset,Acessórios,1,220,Sudeste,Marketplace
+1082,2025-11-23,Teclado,Eletrônicos,3,150,Sul,Loja Física
+1083,2025-10-10,Webcam,Acessórios,6,280,Centro-Oeste,Loja Física
+1084,2025-02-27,Notebook,Eletrônicos,1,3500,Sul,Loja Física
+1085,2025-07-09,Notebook,Eletrônicos,5,3500,Norte,Site
+1086,2025-03-07,Headset,Acessórios,1,220,Nordeste,Marketplace
+1087,2025-07-03,Notebook,Eletrônicos,2,3500,Sul,Loja Física
+1088,2025-07-01,Mouse,Eletrônicos,5,80,Centro-Oeste,Loja Física
+1089,2025-05-02,Teclado,Eletrônicos,2,150,Sul,Marketplace
+1090,2025-04-02,Notebook,Eletrônicos,6,3500,Nordeste,Marketplace
+1091,2025-05-17,Monitor,Eletrônicos,2,900,Sudeste,Marketplace
+1092,2025-08-29,Notebook,Eletrônicos,2,3500,Sul,Marketplace
+1093,2025-06-06,Mesa de Escritório,Móveis,2,850,Sul,Site
+1094,2025-07-24,Monitor,Eletrônicos,3,900,Nordeste,Site
+1095,2025-06-29,Cadeira Gamer,Móveis,6,1200,Norte,Marketplace
+1096,2025-06-19,SSD 1TB,Informática,1,450,Sudeste,Marketplace
+1097,2025-10-25,Teclado,Eletrônicos,3,150,Sudeste,Site
+1098,2025-08-11,Pen Drive,Informática,3,50,Nordeste,Marketplace
+1099,2025-09-19,Pen Drive,Informática,1,50,Centro-Oeste,Loja Física
+1100,2025-05-11,Monitor,Eletrônicos,1,900,Centro-Oeste,Site
+1101,2025-10-03,SSD 1TB,Informática,6,450,Sul,Marketplace
+1102,2025-02-05,Headset,Acessórios,6,220,Nordeste,Loja Física
+1103,2025-12-06,Mesa de Escritório,Móveis,1,850,Nordeste,Loja Física
+1104,2025-12-08,Cadeira Gamer,Móveis,4,1200,Nordeste,Marketplace
+1105,2025-10-11,Cadeira Gamer,Móveis,2,1200,Sul,Marketplace
+1106,2025-12-13,Headset,Acessórios,6,220,Sul,Loja Física
+1107,2025-06-04,Pen Drive,Informática,4,50,Norte,Site
+1108,2025-05-27,Cadeira Gamer,Móveis,2,1200,Centro-Oeste,Loja Física
+1109,2025-12-02,Pen Drive,Informática,3,50,Centro-Oeste,Marketplace
+1110,2025-12-12,Webcam,Acessórios,2,280,Norte,Marketplace
+1111,2025-12-04,Teclado,Eletrônicos,1,150,Nordeste,Loja Física
+1112,2025-06-21,Pen Drive,Informática,1,50,Sul,Loja Física
+1113,2025-04-26,Cadeira Gamer,Móveis,2,1200,Sul,Site
+1114,2025-05-06,Notebook,Eletrônicos,4,3500,Norte,Site
+1115,2025-08-01,Webcam,Acessórios,6,280,Norte,Site
+1116,2025-09-11,Headset,Acessórios,4,220,Sul,Site
+1117,2025-02-24,Notebook,Eletrônicos,4,3500,Sul,Site
+1118,2025-08-26,SSD 1TB,Informática,1,450,Norte,Site
+1119,2025-08-22,Mouse,Eletrônicos,2,80,Centro-Oeste,Loja Física
+1120,2025-10-14,SSD 1TB,Informática,5,450,Nordeste,Marketplace
+1121,2025-09-16,Pen Drive,Informática,4,50,Norte,Marketplace
+1122,2025-09-01,Teclado,Eletrônicos,4,150,Nordeste,Site
+1123,2025-09-24,Cadeira Gamer,Móveis,4,1200,Sul,Marketplace
+1124,2025-02-09,Webcam,Acessórios,6,280,Nordeste,Site
+1125,2025-06-21,Cadeira Gamer,Móveis,3,1200,Norte,Site
+1126,2025-03-19,Teclado,Eletrônicos,2,150,Centro-Oeste,Loja Física
+1127,2025-12-28,Teclado,Eletrônicos,2,150,Sudeste,Marketplace
+1128,2025-06-19,Headset,Acessórios,5,220,Centro-Oeste,Marketplace
+1129,2025-04-16,Notebook,Eletrônicos,4,3500,Centro-Oeste,Loja Física
+1130,2025-10-22,Notebook,Eletrônicos,4,3500,Centro-Oeste,Site
+1131,2025-06-02,Mesa de Escritório,Móveis,4,850,Centro-Oeste,Loja Física
+1132,2025-11-05,SSD 1TB,Informática,2,450,Centro-Oeste,Site
+1133,2025-08-12,Cadeira Gamer,Móveis,4,1200,Sudeste,Marketplace
+1134,2025-12-09,Mesa de Escritório,Móveis,6,850,Centro-Oeste,Loja Física
+1135,2025-08-28,Teclado,Eletrônicos,2,150,Norte,Loja Física
+1136,2025-07-21,Notebook,Eletrônicos,5,3500,Norte,Loja Física
+1137,2025-02-12,Notebook,Eletrônicos,6,3500,Centro-Oeste,Site
+1138,2025-04-04,Webcam,Acessórios,1,280,Nordeste,Marketplace
+1139,2025-04-19,Mesa de Escritório,Móveis,4,850,Nordeste,Marketplace
+1140,2025-05-23,Headset,Acessórios,4,220,Nordeste,Site
+1141,2025-01-10,Webcam,Acessórios,6,280,Norte,Site
+1142,2025-04-25,Mesa de Escritório,Móveis,6,850,Sudeste,Loja Física
+1143,2025-01-16,Notebook,Eletrônicos,2,3500,Sul,Site
+1144,2025-03-20,Pen Drive,Informática,2,50,Sul,Marketplace
+1145,2025-10-16,Mouse,Eletrônicos,2,80,Centro-Oeste,Loja Física
+1146,2025-07-08,Cadeira Gamer,Móveis,2,1200,Norte,Loja Física
+1147,2025-03-25,Mouse,Eletrônicos,3,80,Sudeste,Loja Física
+1148,2025-06-09,Notebook,Eletrônicos,5,3500,Centro-Oeste,Marketplace
+1149,2025-02-08,Monitor,Eletrônicos,5,900,Sul,Site
+1150,2025-12-17,Cadeira Gamer,Móveis,5,1200,Sudeste,Loja Física
+1151,2025-06-27,Notebook,Eletrônicos,5,3500,Centro-Oeste,Loja Física
+1152,2025-02-05,Mesa de Escritório,Móveis,5,850,Nordeste,Site
+1153,2025-09-08,Headset,Acessórios,1,220,Centro-Oeste,Marketplace
+1154,2025-12-29,Webcam,Acessórios,2,280,Centro-Oeste,Site
+1155,2025-11-30,SSD 1TB,Informática,3,450,Norte,Loja Física
+1156,2025-08-27,Webcam,Acessórios,4,280,Norte,Marketplace
+1157,2025-05-06,Mesa de Escritório,Móveis,1,850,Nordeste,Marketplace
+1158,2025-08-26,Monitor,Eletrônicos,5,900,Norte,Loja Física
+1159,2025-06-22,Headset,Acessórios,1,220,Centro-Oeste,Marketplace
+1160,2025-09-07,Teclado,Eletrônicos,2,150,Nordeste,Marketplace
+1161,2025-05-24,Mesa de Escritório,Móveis,5,850,Nordeste,Loja Física
+1162,2025-09-22,Notebook,Eletrônicos,2,3500,Sudeste,Site
+1163,2025-09-08,Headset,Acessórios,5,220,Sul,Loja Física
+1164,2025-11-27,Webcam,Acessórios,6,280,Centro-Oeste,Marketplace
+1165,2025-02-17,Notebook,Eletrônicos,3,3500,Sul,Marketplace
+1166,2025-06-06,Monitor,Eletrônicos,6,900,Norte,Marketplace
+1167,2025-10-11,Webcam,Acessórios,5,280,Nordeste,Marketplace
+1168,2025-06-19,SSD 1TB,Informática,3,450,Centro-Oeste,Marketplace
+1169,2025-05-09,Cadeira Gamer,Móveis,2,1200,Sudeste,Loja Física
+1170,2025-06-11,Monitor,Eletrônicos,1,900,Norte,Loja Física
+1171,2025-04-09,Teclado,Eletrônicos,2,150,Centro-Oeste,Marketplace
+1172,2025-09-26,Pen Drive,Informática,5,50,Nordeste,Site
+1173,2025-06-01,Monitor,Eletrônicos,2,900,Nordeste,Site
+1174,2025-01-08,Cadeira Gamer,Móveis,6,1200,Norte,Site
+1175,2025-01-24,Cadeira Gamer,Móveis,1,1200,Norte,Marketplace
+1176,2025-11-23,Teclado,Eletrônicos,4,150,Sudeste,Site
+1177,2025-05-26,Pen Drive,Informática,4,50,Centro-Oeste,Marketplace
+1178,2025-04-05,Mesa de Escritório,Móveis,1,850,Nordeste,Marketplace
+1179,2025-02-03,Mouse,Eletrônicos,4,80,Centro-Oeste,Site
+1180,2025-11-19,Pen Drive,Informática,6,50,Sudeste,Site
